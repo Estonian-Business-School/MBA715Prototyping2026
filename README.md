@@ -10,7 +10,7 @@ MBA716 is the integrating course of Module II of the Digital Product Management 
 | MBA716 Capstone II | Marko Rillo | [MarkoRillo](https://github.com/markorillo) | Testing, iteration, architecture, pitch |
 | Product Council Member | Kalle Volkov | [Cal6](https://github.com/cal6) | Code review and handover |
 | Product Council Member | Mart Parve | [MartParve](https://github.com/martparve) | Code review and handover |
-| Product Council Member | Eveli Karner | - | Demo review and handover |
+| Product Council Member | Eveli Karner | [eKarner-git](https://github.com/ekarner-git) | Code review and handover |
 
 
 You work **individually** on your own product. In class, you work in groups of 4–5 on one group member's project at a time, using the same templates you then fill in at home.
