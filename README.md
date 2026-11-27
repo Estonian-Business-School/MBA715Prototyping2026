@@ -6,9 +6,11 @@ MBA716 is the integrating course of Module II of the Digital Product Management 
 |---|---|---|---|
 | DIG709 AI-Based User Requirements | Martin Maduka Ejeagwu | [MartinMaduka](https://github.com/martinmaduka) | Understanding the requirements process and results. |
 | DIG710 UX Design | Tanel Kärp | [TanelKarp](https://github.com/tanelkarp) | Clickable prototype (V0), visual identity |
-| DIG711 AI-based Product Development | Indrek Seppo | [iseppo](https://github.com/iseppo) | The working application |
+| DIG711 AI-based Product Development | Indrek Seppo | [iSeppo](https://github.com/iseppo) | The working application |
 | MBA716 Capstone II | Marko Rillo | [MarkoRillo](https://github.com/markorillo) | Testing, iteration, architecture, pitch |
 | Product Council Member | Kalle Volkov | [Cal6](https://github.com/cal6) | Code review and handover |
+| Product Council Member | Mart Parve | [MartParve](https://github.com/martparve) | Code review and handover |
+| Product Council Member | Eveli Karner | - | Demo review and handover |
 
 
 You work **individually** on your own product. In class, you work in groups of 4–5 on one group member's project at a time, using the same templates you then fill in at home.
